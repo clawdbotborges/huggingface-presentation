@@ -1,0 +1,246 @@
+{
+  "title": "Hugging Face: The GitHub of Machine Learning",
+  "author": "Davi",
+  "duration": "~25 minutes",
+  "slides": [
+    {
+      "id": 1,
+      "title": "Hugging Face",
+      "subtitle": "The GitHub of Machine Learning 🤗",
+      "type": "title",
+      "narration": "Welcome! Today we're diving into Hugging Face, one of the most important platforms in the AI world. If you've ever wondered how developers get access to those amazing AI models like Llama or BERT, the answer is often Hugging Face. By the end of this presentation, you'll understand what it is, why it matters, and how it connects to everything else in the AI ecosystem. Let's get started!"
+    },
+    {
+      "id": 2,
+      "title": "The AI Challenge",
+      "subtitle": "Why is AI so expensive?",
+      "type": "problem",
+      "points": [
+        "Training a large AI model costs millions of dollars",
+        "Requires massive GPU clusters and months of compute",
+        "Most companies can't afford to train their own models",
+        "Even using models requires technical expertise",
+        "Finding the right model is like searching for a needle in a haystack"
+      ],
+      "narration": "Before we talk about Hugging Face, let's understand the problem it solves. Training a state-of-the-art AI model can cost millions of dollars. You need huge GPU clusters running for months. Most companies simply can't afford this. And even if you just want to USE an existing model, you need to know where to find it, how to download it, and how to run it. It's been a major barrier to AI adoption. There had to be a better way."
+    },
+    {
+      "id": 3,
+      "title": "What is Hugging Face?",
+      "subtitle": "The central hub for AI",
+      "type": "content",
+      "points": [
+        "A platform and community for machine learning",
+        "Like GitHub, but specifically for AI models",
+        "Over 500,000 pre-trained models available",
+        "100,000+ datasets for training",
+        "Free to use for most features"
+      ],
+      "highlight": "500,000+ free AI models",
+      "narration": "Enter Hugging Face! Think of it as GitHub, but instead of code repositories, it hosts AI models. It's a platform AND a community where researchers and developers share their work. With over 500,000 pre-trained models and 100,000 datasets, it's become THE place to find and share AI. The best part? Most of it is completely free to use. You can download and run cutting-edge AI models without spending a dime on training."
+    },
+    {
+      "id": 4,
+      "title": "The Origin Story",
+      "subtitle": "From chatbot to $4.5 billion",
+      "type": "content",
+      "points": [
+        "Founded in 2016 in New York City",
+        "Started as a teen chatbot app",
+        "Named after the 🤗 hugging face emoji",
+        "Pivoted to open-source ML tools",
+        "Now valued at over $4.5 billion"
+      ],
+      "narration": "The story of Hugging Face is pretty wild. It was founded in 2016 by three French entrepreneurs in New York. Originally, it was just a chatbot app for teenagers! The name comes from the hugging face emoji. But the founders saw a bigger opportunity in making AI more accessible. They pivoted to building open-source machine learning tools, and it exploded. Today, Hugging Face is valued at over 4.5 billion dollars and is used by everyone from startups to Fortune 500 companies."
+    },
+    {
+      "id": 5,
+      "title": "The Model Hub",
+      "subtitle": "Every AI model you could need",
+      "type": "models",
+      "models": [
+        { "name": "Llama 2 & 3", "org": "Meta" },
+        { "name": "BERT", "org": "Google" },
+        { "name": "Mistral", "org": "Mistral AI" },
+        { "name": "Stable Diffusion", "org": "Stability AI" },
+        { "name": "Whisper", "org": "OpenAI" },
+        { "name": "GPT-2", "org": "OpenAI" }
+      ],
+      "note": "Plus 500,000+ more models!",
+      "narration": "The heart of Hugging Face is the Model Hub. It's like an app store for AI models. You'll find all the big names: Meta's Llama, Google's BERT, Mistral, Stable Diffusion for images, Whisper for speech recognition, and hundreds of thousands more. Each model has a page with documentation, example code, and often a demo you can try right in your browser. It's revolutionized how developers discover and use AI."
+    },
+    {
+      "id": 6,
+      "title": "The Transformers Library",
+      "subtitle": "AI in 3 lines of code",
+      "type": "code",
+      "code": "from transformers import pipeline\n\n# Create a sentiment analyzer\nanalyzer = pipeline('sentiment-analysis')\n\n# Analyze text\nresult = analyzer('I love Hugging Face!')\nprint(result)\n# [{'label': 'POSITIVE', 'score': 0.9998}]",
+      "narration": "What makes Hugging Face so powerful is its Transformers library. With just 3 lines of Python code, you can use state-of-the-art AI models. Import pipeline, create an analyzer, and run it. That's it! The library handles downloading the model, loading it into memory, and running inference. It supports thousands of models for text, images, audio, and more. This simplicity is why Hugging Face became the industry standard."
+    },
+    {
+      "id": 7,
+      "title": "What Can You Do?",
+      "subtitle": "Popular use cases",
+      "type": "usecases",
+      "cases": [
+        {
+          "icon": "💬",
+          "title": "Text Analysis",
+          "desc": "Sentiment, classification, Q&A"
+        },
+        {
+          "icon": "🌐",
+          "title": "Translation",
+          "desc": "100+ languages supported"
+        },
+        {
+          "icon": "🎨",
+          "title": "Image Generation",
+          "desc": "Stable Diffusion and more"
+        },
+        {
+          "icon": "🎤",
+          "title": "Speech & Audio",
+          "desc": "Transcription, text-to-speech"
+        }
+      ],
+      "narration": "What can you actually do with Hugging Face? Pretty much anything in AI. Text analysis like sentiment detection and question answering. Translation between over 100 languages. Image generation with models like Stable Diffusion. Speech recognition with Whisper. Text-to-speech. Named entity recognition. Code generation. The list goes on. Whatever AI task you can think of, there's probably a model for it on Hugging Face."
+    },
+    {
+      "id": 8,
+      "title": "Spaces",
+      "subtitle": "Host your ML apps for free",
+      "type": "features",
+      "features": [
+        {
+          "icon": "🚀",
+          "title": "Instant Deployment",
+          "desc": "Push code, get a live demo"
+        },
+        {
+          "icon": "🆓",
+          "title": "Free CPU Tier",
+          "desc": "Start with zero cost"
+        },
+        {
+          "icon": "⚡",
+          "title": "GPU Options",
+          "desc": "Scale up when you need"
+        },
+        {
+          "icon": "🔗",
+          "title": "Easy Sharing",
+          "desc": "Public URL to share your work"
+        }
+      ],
+      "narration": "Hugging Face Spaces lets you host your machine learning apps for free. Push your code, and boom - you have a live demo with a public URL. The free tier includes CPU computing, which is enough for many models. Need more power? You can upgrade to GPU instances starting at just 40 cents per hour. It's become incredibly popular for researchers to share demos of their work and for developers to prototype AI features."
+    },
+    {
+      "id": 9,
+      "title": "Why Would You Pay?",
+      "subtitle": "Free vs Pro vs Enterprise",
+      "type": "tips",
+      "tips": [
+        "Free: Unlimited model access, basic Spaces, community support",
+        "PRO ($9/mo): Priority GPU queue, better rate limits, H200 access",
+        "Team ($20/user/mo): Collaboration, SSO, audit logs",
+        "Enterprise ($50+/user/mo): Security, compliance, dedicated support",
+        "Compute: Pay-as-you-go for GPU power ($0.40-$40/hour)"
+      ],
+      "narration": "So why would you pay when so much is free? The free tier is genuinely powerful - unlimited model access and basic hosting. But the PRO tier at just 9 dollars a month gets you priority access to GPUs and skips the queue. Teams get collaboration features and security controls at 20 dollars per user. Enterprise adds compliance, custom contracts, and dedicated support. And you only pay for compute when you actually use GPU resources."
+    },
+    {
+      "id": 10,
+      "title": "Real Costs",
+      "subtitle": "What you'll actually spend",
+      "type": "benchmark",
+      "comparisons": [
+        { "label": "Solo Dev Testing", "value": 30, "time": "$29/mo" },
+        { "label": "Startup MVP", "value": 50, "time": "$150/mo" },
+        { "label": "Production App", "value": 100, "time": "$500+/mo" }
+      ],
+      "metrics": [
+        "Free tier is enough for learning and prototypes",
+        "Most developers spend $10-50/month",
+        "Production workloads scale with usage"
+      ],
+      "narration": "Let's talk real numbers. A solo developer testing an AI feature might spend around 29 dollars a month - 9 for PRO plus some GPU time. A startup building an MVP could spend around 150 dollars monthly. Production apps with constant traffic might run 500 dollars or more. But here's the key: the free tier is genuinely enough for learning, prototyping, and even small projects. You only pay when you scale."
+    },
+    {
+      "id": 11,
+      "title": "HF + vLLM",
+      "subtitle": "The perfect combination",
+      "type": "concept",
+      "analogy": {
+        "title": "Think of it like this",
+        "traditional": "Hugging Face: The library where you find the books (models)",
+        "vllm": "vLLM: The speed-reading technique to consume them fast"
+      },
+      "points": [
+        "Download models from Hugging Face Hub",
+        "Serve them with vLLM for maximum speed",
+        "One line of code connects them",
+        "Best of both worlds!"
+      ],
+      "narration": "Remember our vLLM presentation? Here's where it all connects. Hugging Face is where you FIND models - it's like a library. vLLM is how you SERVE them fast - it's the speed-reading technique. They work perfectly together. You download a model from Hugging Face, then serve it with vLLM for 24x faster throughput. In fact, vLLM's default is to load models directly from Hugging Face with just one line of code. They're meant to work together!"
+    },
+    {
+      "id": 12,
+      "title": "Who Uses It?",
+      "subtitle": "Industry adoption",
+      "type": "content",
+      "points": [
+        "Meta uses it to distribute Llama models",
+        "Google shares research models like BERT",
+        "Microsoft, Amazon, Intel contribute models",
+        "50,000+ organizations worldwide",
+        "Millions of developers every month"
+      ],
+      "narration": "Who actually uses Hugging Face? Everyone. Meta distributes their Llama models through it. Google shares research models like BERT. Microsoft, Amazon, Intel - all the big tech companies contribute. Over 50,000 organizations use the platform, from tiny startups to Fortune 500 companies. Millions of developers access it every month. It's become the de facto standard for sharing machine learning models."
+    },
+    {
+      "id": 13,
+      "title": "Getting Started",
+      "subtitle": "Your first steps",
+      "type": "code",
+      "steps": [
+        {
+          "title": "1. Create a free account",
+          "code": "# Visit huggingface.co and sign up",
+          "note": "Takes 30 seconds"
+        },
+        {
+          "title": "2. Install the library",
+          "code": "pip install transformers",
+          "note": "That's all you need!"
+        },
+        {
+          "title": "3. Run your first model",
+          "code": "from transformers import pipeline\nclassifier = pipeline('sentiment-analysis')\nclassifier('I love AI!')"
+        }
+      ],
+      "narration": "Ready to try it yourself? Getting started is easy. First, create a free account at huggingface.co - takes 30 seconds. Then install the transformers library with pip install transformers. Now you can run your first model in just 3 lines of code. Create a pipeline, pass in some text, and you'll get AI-powered analysis. That's it! From zero to AI in under 5 minutes."
+    },
+    {
+      "id": 14,
+      "title": "Resources",
+      "subtitle": "Learn more",
+      "type": "resources",
+      "links": [
+        { "title": "Hugging Face Hub", "url": "huggingface.co" },
+        { "title": "Documentation", "url": "huggingface.co/docs" },
+        { "title": "Free Course", "url": "huggingface.co/course" },
+        { "title": "Community", "url": "discuss.huggingface.co" }
+      ],
+      "narration": "Want to learn more? The Hugging Face website has everything. The Hub is where you browse models. The documentation covers every feature. They even have a free course that teaches you NLP and transformers from scratch. And there's an active community forum where you can ask questions and get help. All of these resources are completely free."
+    },
+    {
+      "id": 15,
+      "title": "Thank You!",
+      "subtitle": "Questions?",
+      "type": "end",
+      "contact": "Now go build something amazing! 🤗",
+      "narration": "That's Hugging Face in a nutshell! The platform that democratized AI and made it accessible to everyone. Combined with tools like vLLM for fast serving, you have everything you need to build AI-powered applications. Thank you for watching, and go build something amazing!"
+    }
+  ]
+}
